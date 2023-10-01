@@ -1,13 +1,16 @@
 ### SuttaCentral Voice Links
 [SuttaCentral](https://suttacentral.net) hosts a vast number of Early Buddhist Text (EBT) content. 
-A good portion of that EBT content has been systematically organized as _segmented texts_  
+A good portion of that EBT content has been systematically organized as _segmented texts_.
 A segmented sutta, for example, comprises individually numbered segments such as
 
 > [SN42.11:2.11](https://suttacentral.net/sn42.11/en/sujato#sn42.11:2.11): For desire is the root of suffering.
 
-Since segments are individually numbered, they can be referenced, translated, and heard.
+Since segments are individually numbered, they can be referenced, translated, and heard. 
+The latter point is important because listening is a different mode of perception than reading.
+In fact, listening is so different that listening to an EBT document is handled by
+a separate website for SuttaCentral Voice (Voice).
 
-SuttaCentral Voice (Voice) links are found throughout SuttaCentral. 
+Voice links are found throughout SuttaCentral. 
 These audio links take users to [voice.suttacentral.net](https://voice.suttacentral.net),
 which is an affiliate website dedicated to SuttaCentral audio.
 
