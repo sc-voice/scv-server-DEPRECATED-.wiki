@@ -8,7 +8,7 @@ A segmented sutta, for example, comprises individually numbered segments such as
 Since segments are individually numbered, they can be referenced, translated, and heard. 
 The latter point is important because listening is a different mode of perception than reading.
 In fact, listening is so different that listening to an EBT document is handled by
-a separate website for SuttaCentral Voice (Voice).
+a separate websi, SuttaCentral Voice (Voice).
 
 Voice links are found throughout SuttaCentral. 
 These audio links take users to [voice.suttacentral.net](https://voice.suttacentral.net),
